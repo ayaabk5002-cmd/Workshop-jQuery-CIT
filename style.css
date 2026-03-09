@@ -1,0 +1,73 @@
+.bg-logo-dark {
+  background-color: #0b192c !important;
+}
+
+.addc {
+  color: #0b192cda !important;
+}
+
+.main-container {
+  margin-top: 5rem !important;
+}
+
+#home {
+    background-image: linear-gradient(rgba(11, 25, 44, 0.6), rgba(11, 25, 44, 0.9)), url('917b3a09c08ebe73ea2b32f41cff6c13-845x475.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+}
+
+.navbar {
+    transition: all 0.4s ease-in-out;
+}
+
+.navbar-scrolled {
+    background-color: rgba(11, 25, 44, 0.85) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fade-section {
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .bg-light {
+    background-color: #121212 !important;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4) !important;
+}
+
+body.dark-mode .text-muted {
+    color: #a0aab2 !important;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5 {
+    color: #ffffff !important;
+}
+
+body.dark-mode .modal-content,
+body.dark-mode .form-control {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+    border-color: #444 !important;
+}

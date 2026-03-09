@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Informatique et Télécoms - INPT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="scrollProgressBar" style="position: fixed; top: 0; left: 0; height: 5px; background: #0d6efd; z-index: 9999; width: 0%; transition: width 0.1s;"></div>
+    
+    <div id="slidingBanner" style="display:none; position:fixed; top:0; width:100%; background:#ffc107; text-align:center; padding:10px; z-index:9998; font-weight:bold; color: #000;">
+        📢 Don't miss our next Web Dev Workshop!
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-logo-dark shadow fixed-top" id="mainNavbar">
+        <div class="container">
+            <a href="#home" class="fw-bold navbar-brand">CIT INPT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#activities">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competitions">Competitions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <button id="darkModeToggle" class="btn btn-outline-light btn-sm rounded-pill px-3">🌙 Dark Mode</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="mt-5 hero d-flex text-center align-items-center">
+        <div class="container pt-5 position-relative">
+            <h1 class="display-3 fw-bold mb-4" id="heroTitle"></h1>
+            <p class="lead fs-4 mx-auto mb-5" style="max-width: 800px;" id="heroDesc">
+                Take your skills beyond the classroom. Work on hands-on technical projects, solve real-world problems, and build a strong portfolio before you graduate.
+            </p>
+            <a href="join.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill shadow-sm">Join us today</a>    
+        </div>
+    </section>
+
+    <section class="py-5 fade-section" id="about">
+        <div class="container">
+            <button id="toggleAboutBtn" class="btn btn-sm btn-outline-primary mb-3">Hide/Show Description</button>
+            <div class="row align-items-center" id="aboutContent">
+                <div class="col-md-6 clublogo mb-4 mb-md-0">
+                    <img src="cit.jpg" alt="cit logo" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold section-title mb-3">About Our Club</h2>
+                    <p class="text-muted">The Club Informatique et Télécoms (CIT) holds the proud title of being the very first extracurricular club established at INPT. Created by student engineers for student engineers, our club serves as a dynamic hub for tech enthusiasts in Rabat and across Morocco.</p>
+                    <p class="text-muted">We aim to bridge the gap between academic theory and practical application by organizing hands-on workshops, coding competitions, and national tech events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5 fade-section" id="activities">
+        <div class="container text-center mt-4">
+            <h2 class="fw-bold section-title mb-5" id="activitiesTitle">Our activities</h2>
+            <div class="row g-4" id="activitiesRow">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 act-card">
+                        <div class="card-body p-4">
+                            <i class="bi bi-laptop display-4 text-primary mb-3 d-block"></i>
+                            <h4 class="card-title fw-bold">Workshops</h4>
+                            <p class="card-text text-muted">Hands-on technical workshops covering modern software development, networking, and technologies.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100 border-0 act-card">
+                        <div class="card-body p-4">
+                            <i class="bi bi-code-slash display-4 text-success mb-3 d-block"></i>
+                            <h4 class="card-title fw-bold">Coding & Projects</h4>
+                            <p class="card-text text-muted">Regular coding challenges, algorithmic problem-solving, and collaborative learning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competitions" class="py-5 fade-section">
+        <div class="container text-center mt-4">
+            <h2 class="fw-bold mb-5 section-title">Upcoming Competitions</h2>
+            <div class="card shadow border-0 mx-auto comp-card" style="max-width: 600px;">
+                <img src="com.jpeg" class="card-img-top img-fluid" alt="Ramadan League">
+                <div class="card-body p-4">
+                   <h3 class="card-title fw-bold">Ramadan League</h3>
+                   <p class="card-text text-muted mt-3">Sharpen your algorithms, break into systems, decode the data — and compete with the best.</p>
+                   <a href="#" class="btn btn-primary px-4">Register Now</a>
+                   <button class="btn btn-outline-warning inner-btn ms-2 px-4">Highlight Card</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="bg-light py-5 fade-section">
+        <div class="container text-center mt-4">
+            <h2 class="fw-bold mb-5 section-title">Meet Our Team</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-0 h-100 team-card">
+                        <div class="card-body p-4 d-flex flex-column justify-content-center align-items-center">
+                            <i class="bi bi-person-workspace display-1 text-secondary mb-3"></i>
+                            <h5 class="card-title text-primary fw-bold">Hassan Farsi</h5>
+                            <p class="card-text text-muted fw-semibold">Professor / Leader</p>
+                            <button class="btn btn-danger btn-sm delete-btn mt-auto">Delete Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-0 h-100 team-card">
+                        <img src="club/anas.jpg" class="card-img-top" alt="President" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">Anas Chakrone</h5>
+                            <p class="card-text text-muted fw-semibold">Club President</p>
+                            <button class="btn btn-danger btn-sm delete-btn mt-2">Delete Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-0 h-100 team-card">
+                        <img src="club/taha.jpg" alt="Vice President" class="card-img-top" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">Taha Zizah</h5>
+                            <p class="card-text text-muted fw-semibold">Vice President</p>
+                            <button class="btn btn-danger btn-sm delete-btn mt-2">Delete Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-0 h-100 team-card">
+                        <img src="club/ilyas.jpg" class="card-img-top" alt="Tech Lead" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">Ilyass Aamoum</h5>
+                            <p class="card-text text-muted fw-semibold">Conseiller</p>
+                            <button class="btn btn-danger btn-sm delete-btn mt-2">Delete Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white text-center py-4">
+        <p class="mb-0">© 2026 Club Informatique et Télécoms (CIT) - INPT</p>
+    </footer>
+
+    <button id="backToTop" class="btn btn-primary shadow-lg rounded-circle" style="display:none; position:fixed; bottom:30px; right:30px; z-index:1000; width: 50px; height: 50px;">
+        <i class="bi bi-arrow-up fs-4"></i>
+    </button>
+
+    <div id="scrollLockOverlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(11, 25, 44, 0.95); z-index:10000; display:none; flex-direction:column; justify-content:center; align-items:center; backdrop-filter: blur(10px);">
+        <div class="text-center bg-white p-5 rounded-4 shadow-lg mx-3" style="max-width: 500px;">
+            <i class="bi bi-shield-lock-fill text-warning mb-3" style="font-size: 4rem;"></i>
+            <h2 class="fw-bold text-dark mb-3">Pause Lecture !</h2>
+            <p class="lead text-muted mb-4">Vous défilez un peu trop vite. Prenez un instant pour découvrir nos activités en détail.</p>
+            <button id="unlockBtn" class="btn btn-warning btn-lg px-5 rounded-pill shadow fw-bold text-dark">Déverrouiller la page</button>
+        </div>
+    </div>
+
+    <div class="modal fade" id="promoModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-primary text-white border-0">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-bell-fill me-2"></i> Announcement</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <h4 class="fw-bold">Ramadan League Registration is OPEN!</h4>
+                    <p class="text-muted mt-2">Don't miss your chance to participate in the biggest event of the year.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scriptindex.js"></script>
+</body>
+</html>
